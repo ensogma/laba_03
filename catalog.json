@@ -1,0 +1,21 @@
+{
+  "format_version": 2,
+  "classrooms": [
+    {
+      "id": "c2eebaa9-722a-49be-ad67-d9bf041b7ccf",
+      "name": "Auditorium 100",
+      "category": "lecture room",
+      "year": 2018,
+      "capacity": 20,
+      "floor": 2
+    },
+    {
+      "id": "c6555962-ba25-477e-ac7e-26b08624b548",
+      "name": "Auditorium 101",
+      "category": "lecture room",
+      "year": 2019,
+      "capacity": 40,
+      "floor": 4
+    }
+  ]
+}
